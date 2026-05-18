@@ -55,7 +55,7 @@ export function Home() {
               ></div>
               
               <img 
-                src={dashboardImg} 
+                src="https://webapi.tahsildar.com.tr/media/2024/11/145/anasayfa-form.png" 
                 alt="Tahsilora Dashboard" 
                 className="w-full h-auto drop-shadow-2xl rounded-[2rem] ring-1 ring-gray-900/5 shadow-[0_40px_80px_-20px_rgba(0,0,0,0.15)] bg-white object-cover object-left-top relative z-10" 
               />
@@ -67,46 +67,114 @@ export function Home() {
       </section>
 
       {/* Marquee Section */}
-      <section className="py-16 bg-white overflow-hidden border-b border-gray-50 relative">
+      <section className="py-20 bg-white overflow-hidden border-b border-gray-50 relative">
         <div className="absolute inset-y-0 left-0 w-24 md:w-40 bg-gradient-to-r from-white to-transparent z-10 pointer-events-none"></div>
         <div className="absolute inset-y-0 right-0 w-24 md:w-40 bg-gradient-to-l from-white to-transparent z-10 pointer-events-none"></div>
         
-        <div className="max-w-7xl mx-auto px-8 mb-8">
-          <p className="text-center font-bold text-[11px] text-gray-400 uppercase tracking-[0.2em]">
-            ANLAŞMALI BANKA VE KURULUŞLAR
+        <div className="max-w-7xl mx-auto px-8 mb-12">
+          <p className="text-center font-bold text-sm text-[#0a2540] uppercase tracking-[0.2em] animate-pulse">
+            ANLAŞMALI BANKALAR VE ÖDEME KURULUŞLARI
           </p>
         </div>
-        <div className="flex w-max gap-16 pr-16 animate-marquee items-center opacity-40 hover:opacity-70 transition-opacity mb-16">
-          {['AKBANK', 'GARANTİ BBVA', 'İŞ BANKASI', 'YAPI KREDİ', 'VAKIFBANK', 'ZİRAAT BANKASI', 'QNB', 'TEB', 'HALKBANK', 'DENİZBANK', 'KUVEYT TÜRK', 'ALBARAKA TÜRK', 'FİBABANKA', 'TÜRKİYE FİNANS', 'ŞEKERBANK'].map((bank, i) => (
-             <div key={i} className="flex items-center gap-3 whitespace-nowrap">
-               <div className="w-8 h-8 rounded-full border-2 border-gray-200 flex items-center justify-center text-[10px] font-bold text-gray-400">{bank.substring(0,1)}</div>
-               <span className="text-2xl font-display font-black text-[#0a2540]">{bank}</span>
+        
+        <div className="flex w-max gap-12 pr-12 animate-marquee items-center mb-8">
+          {[
+            'https://webapi.tahsildar.com.tr/media/2025/2/483/akbank.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/484/aktifbank.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/485/albaraka.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/486/alternatif-bank.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/487/anadolubank.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/489/denizbank.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/490/fibabanka.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/492/garanti.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/493/halkbank.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/494/hsbc.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/495/icbc.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/496/ing.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/497/kuveyt.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/498/odeobank.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/499/qnb.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/500/sekerbank.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/501/teb.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/502/turkiyefinans.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/503/turkiyeisbankasi.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/504/vakifkatilim.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/505/vakifbank.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/506/yapikredi.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/507/ziraatbankasi.png'
+          ].map((logo, i) => (
+             <div key={i} className="flex items-center justify-center bg-white px-6 py-4 rounded-2xl border border-gray-100 hover:shadow-md transition-shadow h-20 min-w-[160px]">
+               <img src={logo} alt="Banka Logosu" className="max-h-10 w-auto object-contain grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300" />
              </div>
           ))}
           {/* Duplicate for seamless infinite marquee */}
-          {['AKBANK', 'GARANTİ BBVA', 'İŞ BANKASI', 'YAPI KREDİ', 'VAKIFBANK', 'ZİRAAT BANKASI', 'QNB', 'TEB', 'HALKBANK', 'DENİZBANK', 'KUVEYT TÜRK', 'ALBARAKA TÜRK', 'FİBABANKA', 'TÜRKİYE FİNANS', 'ŞEKERBANK'].map((bank, i) => (
-             <div key={`dup-${i}`} className="flex items-center gap-3 whitespace-nowrap">
-               <div className="w-8 h-8 rounded-full border-2 border-gray-200 flex items-center justify-center text-[10px] font-bold text-gray-400">{bank.substring(0,1)}</div>
-               <span className="text-2xl font-display font-black text-[#0a2540]">{bank}</span>
+          {[
+            'https://webapi.tahsildar.com.tr/media/2025/2/483/akbank.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/484/aktifbank.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/485/albaraka.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/486/alternatif-bank.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/487/anadolubank.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/489/denizbank.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/490/fibabanka.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/492/garanti.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/493/halkbank.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/494/hsbc.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/495/icbc.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/496/ing.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/497/kuveyt.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/498/odeobank.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/499/qnb.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/500/sekerbank.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/501/teb.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/502/turkiyefinans.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/503/turkiyeisbankasi.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/504/vakifkatilim.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/505/vakifbank.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/506/yapikredi.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/507/ziraatbankasi.png'
+          ].map((logo, i) => (
+             <div key={`dup-${i}`} className="flex items-center justify-center bg-white px-6 py-4 rounded-2xl border border-gray-100 hover:shadow-md transition-shadow h-20 min-w-[160px]">
+               <img src={logo} alt="Banka Logosu" className="max-h-10 w-auto object-contain grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300" />
              </div>
           ))}
         </div>
 
-        <div className="max-w-7xl mx-auto px-8 mb-8 mt-10">
-          <p className="text-center font-bold text-[11px] text-gray-400 uppercase tracking-[0.2em]">
-            ÖDEME KURULUŞLARI
-          </p>
-        </div>
-        <div className="flex w-max gap-16 pr-16 animate-marquee items-center opacity-40 hover:opacity-70 transition-opacity" style={{ animationDirection: 'reverse' }}>
-          {['ÖDEAL', 'İYZİCO', 'PAYTR', 'MOKA', 'SİPAY', 'PARAM', 'PAYNET', 'OZAN', 'LİDYON', 'ELEKSE', 'PAYTEN', 'PARATİKA', 'CRAFTGATE', 'NOMUPAY', 'PAYBULL'].map((provider, i) => (
-             <div key={i} className="flex items-center gap-3 whitespace-nowrap">
-               <span className="text-3xl font-display font-extrabold text-gray-800 tracking-tight">{provider}</span>
+        <div className="flex w-max gap-12 pr-12 animate-marquee items-center" style={{ animationDirection: 'reverse' }}>
+          {[
+            'https://webapi.tahsildar.com.tr/media/2025/2/525/tami.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/510/iyzigo.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/511/lidio.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/512/moka.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/514/odero.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/516/param.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/517/paratika.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/518/pay-tr.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/521/paycell.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/522/paynet.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/526/tosla.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/523/qnbpay.png'
+          ].map((logo, i) => (
+             <div key={i} className="flex items-center justify-center bg-white px-6 py-4 rounded-2xl border border-gray-100 hover:shadow-md transition-shadow h-20 min-w-[160px]">
+               <img src={logo} alt="Ödeme Kuruluşu Logosu" className="max-h-12 w-auto object-contain grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300" />
              </div>
           ))}
           {/* Duplicate for seamless infinite marquee */}
-          {['ÖDEAL', 'İYZİCO', 'PAYTR', 'MOKA', 'SİPAY', 'PARAM', 'PAYNET', 'OZAN', 'LİDYON', 'ELEKSE', 'PAYTEN', 'PARATİKA', 'CRAFTGATE', 'NOMUPAY', 'PAYBULL'].map((provider, i) => (
-             <div key={`dup-${i}`} className="flex items-center gap-3 whitespace-nowrap">
-               <span className="text-3xl font-display font-extrabold text-gray-800 tracking-tight">{provider}</span>
+          {[
+            'https://webapi.tahsildar.com.tr/media/2025/2/525/tami.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/510/iyzigo.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/511/lidio.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/512/moka.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/514/odero.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/516/param.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/517/paratika.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/518/pay-tr.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/521/paycell.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/522/paynet.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/526/tosla.png',
+            'https://webapi.tahsildar.com.tr/media/2025/2/523/qnbpay.png'
+          ].map((logo, i) => (
+             <div key={`dup-${i}`} className="flex items-center justify-center bg-white px-6 py-4 rounded-2xl border border-gray-100 hover:shadow-md transition-shadow h-20 min-w-[160px]">
+               <img src={logo} alt="Ödeme Kuruluşu Logosu" className="max-h-12 w-auto object-contain grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300" />
              </div>
           ))}
         </div>
@@ -140,7 +208,7 @@ export function Home() {
           <div className="relative flex justify-center lg:justify-end z-10 mt-10 lg:mt-0">
             <div className="relative">
                <img 
-                 src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1470&auto=format&fit=crop" 
+                 src="https://webapi.tahsildar.com.tr/media/2024/11/122/conversions/tek-ekran-pos-op.png" 
                  alt="Banka hesap hareketleri" 
                  className="w-[650px] max-w-full h-auto drop-shadow-2xl rounded-[2.5rem]"
                />
