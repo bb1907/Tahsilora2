@@ -20,8 +20,8 @@ export function Pricing() {
     {
       name: "Kurumsal",
       price: "Özel",
-      description: "Yüksek hacimli ve global vizyonlu kurumsal yapılar için özel tahsilat orkestrasyonu.",
-      features: ["Sınırsız işlem hacmi", "Paywall & Global Monetizasyon", "Banka kampanya yönetimi", "Pazar yeri alt üye işyeri dağıtımı", "SLA Garantisi", "Özel Müşteri Başarı Yöneticisi"]
+      description: "Yüksek hacimli kurumsal yapılar ve holdingler için özel B2B tahsilat orkestrasyonu.",
+      features: ["Sınırsız işlem hacmi", "Sınırsız Banka Hesap Hareketi", "Banka kampanya yönetimi", "Pazar yeri alt üye işyeri dağıtımı", "SLA Garantisi", "Özel Müşteri Başarı Yöneticisi"]
     }
   ];
 

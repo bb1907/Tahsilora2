@@ -3,7 +3,7 @@ export function Partners() {
     <section className="bg-surface-container-low py-16">
       <div className="max-w-7xl mx-auto px-8">
         <p className="font-label text-center uppercase tracking-[0.2em] text-outline text-[10px] mb-12">
-          Global Finansal Ağ Ortaklarımız
+          Entegre Bankalar & Ödeme Kuruluşları
         </p>
         <div className="flex flex-wrap justify-center md:justify-between items-center gap-12 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
           <span className="text-2xl font-display font-extrabold tracking-tighter">

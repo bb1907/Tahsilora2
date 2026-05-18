@@ -14,9 +14,9 @@ export function Integrations() {
       items: ["iyzico", "PayTR", "Param", "Moka", "Hepsipay", "Ozan", "Sipay", "Elekse"]
     },
     {
-      title: "Global Ağlar & Cüzdanlar",
-      desc: "Dünya geneline satış yapmak için gereken global altyapılar.",
-      items: ["Stripe", "PayPal", "Braintree", "Adyen", "Apple Pay", "Google Pay"]
+      title: "Açık Bankacılık & Cüzdanlar",
+      desc: "Kurumsal B2B tahsilat işlemleri için uçtan uca altyapılar.",
+      items: ["Tüm Bankalar (Açık Bankacılık)", "BKM Express", "Masterpass", "GarantiPay", "Fast", "B2B Sadakat Puanları"]
     },
     {
       title: "ERP & Ticari Yazılımlar",
@@ -41,7 +41,7 @@ export function Integrations() {
           Tahsilora Entegrasyon Ekosistemi
         </h1>
         <p className="text-lg text-[#425466]">
-          Tahsilora'ya bir kez entegre olun, dünyadaki tüm ödeme yöntemlerine ve yerel ticari yazılımlarınıza anında erişin.
+          Tahsilora'ya bir kez entegre olun, Türkiye'deki tüm tahsilat yöntemlerine ve kurumsal ticari yazılımlarınıza anında erişin.
         </p>
       </div>
 

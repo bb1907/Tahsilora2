@@ -185,7 +185,7 @@ puts payment.status
           ))}
         </div>
 
-        {/* Global Network Section */}
+        {/* Custom UI Section */}
         <div className="bg-gradient-to-r from-[#1a1f36] to-[#0a2540] border border-gray-800 rounded-3xl p-10 lg:p-16 flex flex-col lg:flex-row items-center gap-12 text-center lg:text-left">
            <div className="flex-1 space-y-6">
               <h2 className="text-3xl lg:text-4xl font-display font-extrabold text-white tracking-tight">Kendi ödeme formunuzu mu yaratmak istiyorsunuz?</h2>

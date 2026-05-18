@@ -67,7 +67,7 @@ export function Features() {
               <h3 className="text-2xl font-headline font-bold mb-4 text-on-surface">Link ile Ödeme</h3>
               <p className="text-on-surface-variant leading-relaxed mb-6">
                 Herhangi bir entegrasyon gerektirmeden, saniyeler içinde
-                oluşturacağınız güvenli linkler ile global ödeme kabul edin.
+                oluşturacağınız güvenli linkler ile hızlıca B2B ödemeler alın.
               </p>
               <button className="text-primary font-bold flex items-center gap-2 group-hover:gap-4 transition-all">
                 Hemen İncele <ArrowRight className="w-5 h-5" />

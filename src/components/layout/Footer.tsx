@@ -1,14 +1,14 @@
 import { Globe, Mail } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { Logo } from '../ui/Logo';
 
 export function Footer() {
   return (
     <footer className="bg-[#f7fafc] border-t border-gray-100 w-full mt-auto">
       <div className="grid grid-cols-1 md:grid-cols-5 gap-16 px-8 py-20 max-w-7xl mx-auto">
         <div className="md:col-span-2">
-          <Link to="/" className="font-display font-extrabold text-2xl tracking-tighter mb-6 block">
-            <span className="text-[#0a2540]">Tahsil</span>
-            <span className="text-[#635bff]">ora</span>
+          <Link to="/" className="mb-6 block w-max">
+            <Logo />
           </Link>
           <p className="font-body text-[#425466] text-sm leading-relaxed mb-6">
             Yeni nesil ödeme orkestrasyonu platformu ile<br /> işletmenizi yarına hazırlayın.
