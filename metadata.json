@@ -1,0 +1,6 @@
+{
+  "name": "Tahsilora Fintech Platform",
+  "description": "Next-generation payment orchestration platform for B2B transactions. Features intelligent routing, retry & fallback, advanced reporting, and enterprise-grade security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
