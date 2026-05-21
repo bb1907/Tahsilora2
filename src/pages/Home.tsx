@@ -15,7 +15,6 @@ export function Home() {
     >
       {/* Hero Section */}
       <section className="relative pt-20 pb-32 overflow-hidden px-8 bg-[#fafbfc] border-b border-gray-100">
-        <div className="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-[#635bff]/5 rounded-full blur-3xl -z-10"></div>
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="z-10">
             <motion.div
@@ -24,11 +23,11 @@ export function Home() {
               transition={{ delay: 0.1 }}
             >
               <h1 className="font-display text-5xl lg:text-[4.5rem] leading-[1.05] font-extrabold text-[#0a2540] tracking-tight mb-8">
-                İhtiyacın Kadar <br/>
-                Kullan, <span className="text-[#635bff]">Kullandığın Kadar Öde.</span>
+                Tüm Tahsilat <br/>
+                İhtiyaçlarınız <span className="text-[#635bff]">Tek Yerde!</span>
               </h1>
               <p className="text-xl text-[#425466] leading-relaxed mb-10 max-w-lg">
-                İşlem komisyonu, yıllık lisans ücretleri ve sınırlamalar olmadan B2B, bayi ve alt bayi tahsilatlarınızı tek panelden yönetin. 
+                Büyük işletmelerden son kullanıcılara kadar olan özel finansal çözümlerimizi keşfedin. Kolay kurulum ve işlemlerle sınırsız bir finans deneyimine adım atın.
               </p>
               <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6">
                 <Link to="/demo" className="bg-[#635bff] hover:bg-[#5851eb] text-white px-8 py-4 rounded-full font-semibold text-lg shadow-lg shadow-[#635bff]/20 transition-all flex items-center justify-center">
@@ -48,19 +47,11 @@ export function Home() {
               transition={{ delay: 0.2 }}
               className="relative z-10 w-full"
             >
-              {/* Hide Original Logo */}
-              <div 
-                className="absolute z-20"
-                style={{ top: "23.5%", left: "25.5%", width: "11%", height: "6%", backgroundColor: "#0b1325" }}
-              ></div>
-              
               <img 
-                src="https://webapi.tahsildar.com.tr/media/2024/11/145/anasayfa-form.png" 
-                alt="Tahsilora Dashboard" 
-                className="w-full h-auto drop-shadow-2xl rounded-[2rem] ring-1 ring-gray-900/5 shadow-[0_40px_80px_-20px_rgba(0,0,0,0.15)] bg-white object-cover object-left-top relative z-10" 
+                src="https://ozan.com/wp-content/themes/ozan2025/assets/images/homepage/fiziki-pos.png" 
+                alt="Ozan Ödeme Çözümleri" 
+                className="w-[120%] lg:w-[130%] -ml-10 h-auto object-contain relative z-10 drop-shadow-2xl hover:scale-105 transition-transform duration-700" 
               />
-              <div className="absolute -bottom-6 -right-6 w-40 h-40 bg-[#635bff]/20 rounded-full blur-3xl -z-10 pointer-events-none"></div>
-              <div className="absolute -top-6 -left-6 w-40 h-40 bg-indigo-500/20 rounded-full blur-3xl -z-10 pointer-events-none"></div>
             </motion.div>
           </div>
         </div>
@@ -208,15 +199,14 @@ export function Home() {
           <div className="relative flex justify-center lg:justify-end z-10 mt-10 lg:mt-0">
             <div className="relative">
                <img 
-                 src="https://webapi.tahsildar.com.tr/media/2024/11/122/conversions/tek-ekran-pos-op.png" 
-                 alt="Banka hesap hareketleri" 
-                 className="w-[650px] max-w-full h-auto drop-shadow-2xl rounded-[2.5rem]"
+                 src="https://ozan.com/wp-content/themes/ozan2025/assets/images/homepage/payment-gateway.png" 
+                 alt="Payment Gateway ve Online Tahsilat" 
+                 className="w-[650px] max-w-full h-auto object-contain"
                />
                <div className="absolute -left-12 top-1/2 -translate-y-1/2 bg-white rounded-2xl p-6 shadow-2xl shadow-gray-200/50 border border-gray-100 backdrop-blur-sm bg-white/95">
                  <div className="text-[10px] font-bold text-[#425466] uppercase tracking-widest mb-1.5">GÜNLÜK İŞLEM</div>
                  <div className="text-3xl font-black text-[#0a2540] whitespace-nowrap">14.2K+ <span className="text-sm font-bold text-emerald-500 tracking-wide">aktarım</span></div>
                </div>
-               <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-[#635bff]/5 rounded-full blur-3xl -z-10"></div>
             </div>
           </div>
         </div>
@@ -236,45 +226,45 @@ export function Home() {
         </div>
       </section>
 
-      {/* Features Grid Section - Arpay Clone */}
+      {/* Features Grid Section - Inspired by Ozan */}
       <section className="py-32 bg-[#fafbfc] border-b border-gray-50">
         <div className="max-w-7xl mx-auto px-8">
           <div className="text-center max-w-3xl mx-auto mb-20">
             <h2 className="font-display text-4xl lg:text-5xl font-extrabold text-[#0a2540] tracking-tight mb-6">
-              Öne Çıkan Özelliklerimiz
+              Neden Biz?
             </h2>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
               {
-                title: "Kredi Kartıyla B2B Tahsilat",
-                desc: "Tüm banka ve ödeme kuruluşlarıyla uyumlu Sanal POS üzerinden tek çekim veya taksitli tahsilat seçenekleri.",
-                icon: <svg className="w-8 h-8 text-[#635bff]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" /></svg>,
-              },
-              {
-                title: "Banka Hesap Hareketleri",
-                desc: "Farklı bankalardaki tüm kurumsal hesaplarınızı tek ekrandan anlık takip edin. Havale/EFT hareketlerini otomatik eşleştirin.",
+                title: "Hızlı Transfer",
+                desc: "Paranız anında hesabınızda! İşlemlerinizi saniyeler içinde tamamlar, iş akışınızda zaman kaybetmezsiniz.",
                 icon: <RefreshCw className="w-8 h-8 text-[#635bff]" />,
               },
               {
-                title: "Sınırsız Bayi / Alt Bayi",
-                desc: "Bayi ve kullanıcı sınırı yoktur. Bayi ağınızı ve tahsilat sistemlerinizi sınırlara takılmadan yönetebilirsiniz.",
+                title: "Taksitli Alışveriş",
+                desc: "Müşterilerinize anlaşmalı banka kartları ile taksitli ödeme imkanı sunarak satışlarınızı artırın.",
+                icon: <svg className="w-8 h-8 text-[#635bff]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" /></svg>,
+              },
+              {
+                title: "Kolay Entegrasyon",
+                desc: "ERP sistemlerinize, kullandığınız ön muhasebe yazılımlarına ve sitenize hızla entegre olun.",
                 icon: <svg className="w-8 h-8 text-[#635bff]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg>,
               },
               {
-                title: "Otomatik Bildirimler",
-                desc: "Ödemeleriniz ve onaylanan tahsilatlarınız hakkında anlık entegre E-posta veya SMS bildirimleri gönderir.",
+                title: "Teknik Destek",
+                desc: "İhtiyaç duyduğunuz her an, uzman destek ekibimiz soru ve sorunlarınız için çözüm üretmeye hazır.",
                 icon: <svg className="w-8 h-8 text-[#635bff]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" /></svg>,
               },
               {
-                title: "Merkezi Kontrol ve B2B Raporlama",
-                desc: "Tüm tahsilatlar, ERP entegrasyonları ve bayi hesap ekstresi işlemleri merkezi bir sistem üzerinden yönetilir.",
+                title: "Gelişmiş Raporlama",
+                desc: "Anlık işlemler, geçmiş tahsilatlar ve detaylı mutabakat raporları ile finansınızı kontrol altında tutun.",
                 icon: <BarChart className="w-8 h-8 text-[#635bff]" />,
               },
               {
-                title: "Güvenli İşlem Altyapısı",
-                desc: "Tahsilatlar %100 veri koruma prensibiyle, PCI DSS ve 3D Secure güvenlik sertifikalarına sahip ödeme altyapısıyla gerçekleşir.",
+                title: "Güvenli Ödeme",
+                desc: "PCI DSS standartlarında ve 3D Secure uyumlu altyapımız ile tüm işlemleriniz tamamen güvende.",
                 icon: <ShieldCheck className="w-8 h-8 text-[#635bff]" />,
               }
             ].map((prod, i) => (
